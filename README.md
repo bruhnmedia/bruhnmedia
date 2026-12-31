@@ -12,7 +12,7 @@
 
 ## LSS Tools Manager
 
-Ein Userscript, das [Leitstellenspiel.de](https://www.leitstellenspiel.de/) um acht Module erweitert. Im eingebauten Appstore schaltest du jedes Modul einzeln ein oder aus.
+Ein Userscript, das [Leitstellenspiel.de](https://www.leitstellenspiel.de/) um neun Module erweitert. Im eingebauten Appstore schaltest du jedes Modul einzeln ein oder aus.
 
 <a href="https://github.com/bruhnmedia/lss-tools-releases#screenshots-und-einblicke">
   <img src="https://raw.githubusercontent.com/bruhnmedia/lss-tools-releases/main/screenshots/bos-ausbauplaner-uebersicht.webp" alt="BOS Ausbauplaner mit Standortübersicht und offenen Prüffällen" width="660">
@@ -28,6 +28,7 @@ Ein Userscript, das [Leitstellenspiel.de](https://www.leitstellenspiel.de/) um a
 | **Kartensteuerung** | Speichert bis zu 30 Kartenpositionen als Favoriten |
 | **Karten-Layouts** | Bietet fünf Desktop-Ansichten für Karte, Einsätze und Wachen |
 | **Leitstellenstatus** | Schaltet Leitstellen direkt in der Wachenliste aktiv oder inaktiv |
+| **Wachen-Check** | Zeigt anhand eigener Vorlagen, welcher Wache Fahrzeuge oder Erweiterungen fehlen |
 
 ### So startest du
 
